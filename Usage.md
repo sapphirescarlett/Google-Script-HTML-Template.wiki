@@ -1,4 +1,4 @@
-- Copy the contents of these files to matching files (you'll need to create the html one, don't enter the file extension when entering filename) to your Google Script project to deploy a HTML Website on Google Script.
-- Place all your JavaScript in the <script> tag in the index.html file.
-- Place all your CSS in the <style> tag in the index.html file.
-- Follow the instructions on the commented lines in Code.gs
+# Deploying a HTML Website with Google Script
+
+1. [Create a Google Script Project](https://github.com/sapphirescarlett/Google-Script-HTML-Template/wiki/...)
+
